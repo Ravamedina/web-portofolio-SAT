@@ -6,27 +6,30 @@ function Projects() {
   const projects = [
     {
       title: "Web school",
-      description: "Search movies using API and view movie details.",
+      description: "Website sekolah online dengan halaman kursus, detail materi, dan navigasi belajar yang responsif.",
       tech: "React, TMDB API, Tailwind CSS",
       demo: "#",
       github: "#",
-      image: project1
+      image: project1,
+      imageAlt: "Screenshot of Web school project showing a movie search interface"
     },
     {
       title: "Web lailys bakery",
-      description: "Get real-time weather info for any city.",
+      description: "Website toko roti Laily's Bakery dengan galeri produk, menu kue, dan tampilan visual yang menarik.",
       tech: "React, OpenWeather API, Vite",
       demo: "#",
       github: "#",
-      image: project2
+      image: project2,
+      imageAlt: "Screenshot of Web lailys bakery project showing bakery website design"
     },
     {
       title: "Web smarthome",
-      description: "Organize daily tasks with add, edit, and delete.",
+      description: "Aplikasi smart home untuk mengelola tugas harian, menambahkan catatan, dan melacak aktivitas rumah.",
       tech: "JavaScript, Local Storage, Tailwind CSS",
       demo: "#",
       github: "#",
-      image: project3
+      image: project3,
+      imageAlt: "Screenshot of Web smarthome project showing smart home task manager"
     }
   ];
 
@@ -42,7 +45,7 @@ function Projects() {
           >
             <img
               src={project.image}
-              alt={project.title}
+              alt={project.imageAlt}
               className="h-48 w-full object-cover"
             />
 
